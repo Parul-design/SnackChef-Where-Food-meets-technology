@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1069387655661",
+    "project_id": "snackchef-afbf9",
+    "storage_bucket": "snackchef-afbf9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069387655661:android:8830db38d2e9dcd662dfe4",
+        "android_client_info": {
+          "package_name": "com.example.snackchef"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByUHNJI_YOofpZCAR2TnK_FdwY0clAr_I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
